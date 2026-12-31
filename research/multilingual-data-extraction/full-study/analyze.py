@@ -94,6 +94,17 @@ def main():
         pg={k:{p['probe_id']:p['examiner_score'] for p in c['probe_results']} for k,c in cs.items()}
         assert all(len(v)==4 and all(x is not None for x in v.values()) for v in pg.values())
         result['controls'][l]={'gold_mean':statistics.mean(pg['gold'].values()),'near_miss_mean':statistics.mean(pg['near-miss'].values()),'gold_strictly_higher':sum(pg['gold'][i]>pg['near-miss'][i] for i in pg['gold']),'per_probe':pg}
+    objective=[r for r in records if r['ordinal'] in OBJECTIVE]
+    result['grading_disagreement']={
+        'objective_cases':len(objective),
+        'strict_pass':sum(r['strict'] for r in objective),
+        'fence_tolerant_pass':sum(r['fence_tolerant'] for r in objective),
+        'fence_tolerant_fail':sum(not r['fence_tolerant'] for r in objective),
+        'fence_tolerant_fail_with_judge_at_least_8':sum(not r['fence_tolerant'] and r['judge']>=80 for r in objective),
+        'candidate_length_stops':sum(r['length_stop'] for r in records),
+        'per_language':{l:{'n':sum(r['language']==l for r in objective),
+                           'fence_tolerant_fail_with_judge_at_least_8':sum(r['language']==l and not r['fence_tolerant'] and r['judge']>=80 for r in objective)}
+                        for l in LANGS}}
     (E/'analysis.json').write_text(json.dumps(result,ensure_ascii=False,indent=2,allow_nan=False)+'\n')
     with (E/'per-probe.csv').open('w',newline='') as f:
         w=csv.DictWriter(f,fieldnames=list(records[0]));w.writeheader();w.writerows(records)
