@@ -17,5 +17,5 @@
   "quantization": "Q4_K_M",
   "template": "model GGUF default chat template",
   "judge": "none (deterministic objective scoring)",
-  "notes": "Initial full-battery setup stopped after two English responses due to CPU throughput; the 36 matched single-slot trials are the completed pilot; further trials pending."
+  "notes": "Initial all-14 smoke run with four slots was stopped after two English answers; excluded. All 112 retained objective trial rows use two CPU threads, one slot, fixed seed, temperature and token cap. Two interrupted batches resumed missing cases from saved responses; no completed case was replaced."
 }

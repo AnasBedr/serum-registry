@@ -43,7 +43,9 @@ language-specific ID.
   before running comparative models. The structural tests are not a substitute
   for linguistic review.
 
-## Planned matched evaluation
+## Matched evaluation protocol
+
+The [local CPU study](../research/multilingual-data-extraction/README.md) completed all seven unambiguous exact-output probes for four open-weight model configurations across four languages (112 responses). A full 14-probe multi-judge study is still future work.
 
 Use the same 3 or more candidate model versions for all four languages, the
 same judge model/version, sampling settings, context and system prompt.

@@ -9,9 +9,13 @@ HERE="$(cd "$(dirname "$0")" && pwd)"
 mkdir -p "$OUT"
 pid=
 trap 'if [ -n "$pid" ]; then kill "$pid" 2>/dev/null || true; fi' EXIT
-ordinals="7,8,11"
-suffix=""
-for n in smol135 smol360 0.5; do
+for segment in first remaining strong; do
+  case "$segment" in
+    first) names="smol135 smol360 0.5"; ordinals="7,8,11"; suffix="" ;;
+    remaining) names="smol135 smol360 0.5"; ordinals="3,5,6,12"; suffix="-more" ;;
+    strong) names="1.5"; ordinals="3,5,6,7,8,11,12"; suffix="" ;;
+  esac
+  for n in $names; do
   META="$HERE/results/model-$n.json"
   F=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["files"][0])' "$META")
   HASH=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["sha256"])' "$META")
@@ -26,5 +30,6 @@ for n in smol135 smol360 0.5; do
   curl -fsS http://127.0.0.1:8777/health >/dev/null
   python3 "$HERE/run.py" --model "$n" --metadata "$META" --out "$OUT/$n$suffix.jsonl" --workers 1 --ordinals "$ordinals" --max-tokens 128
   kill "$pid"; wait "$pid" || true; pid=
+  done
 done
-python3 "$HERE/summarize.py" --directory "$OUT" --ordinals 7,8,11 > "$OUT/summary.json"
+python3 "$HERE/summarize.py" --directory "$OUT" --ordinals 3,5,6,7,8,11,12 > "$OUT/summary.json"
