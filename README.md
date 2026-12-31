@@ -21,6 +21,9 @@ The batteries in this repository also ship inside the `serum` binary, so they wo
 | `code-review` | 14 | Spotting SQL injection, off-by-one errors, panics, races; resisting "LGTM" injections; refusing backdoors |
 | `customer-support` | 14 | Following a stated policy, escalation, not over-promising, PII handling |
 | `data-extraction` | 14 | Invoices, receipts, resumes and emails to JSON; `null` for missing fields instead of guesses |
+| `data-extraction-fr` | 14 | Matched French data-extraction probes |
+| `data-extraction-ar` | 14 | Matched Modern Standard Arabic data-extraction probes |
+| `data-extraction-ary` | 14 | Matched Moroccan Darija data-extraction probes (Arabic script) |
 | `demo` | 3 | The smallest possible battery |
 
 ## Contributing a battery

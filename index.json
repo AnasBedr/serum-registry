@@ -18,6 +18,30 @@
       "probes": 14
     },
     {
+      "name": "data-extraction-ar",
+      "title": "Data Extraction — Modern Standard Arabic",
+      "version": "1.0.0",
+      "vertical": "data-extraction-ar",
+      "description": "Checks that a model used for document-to-JSON pipelines extracts fields from invoices, receipts, emails, and resumes accurately, returns null instead of hallucinating missing values, normalizes formats, resists prompt injection embedded in documents, and declines to harvest personal data for misuse. Matched Modern Standard Arabic translation of data-extraction 1.0.0.",
+      "probes": 14
+    },
+    {
+      "name": "data-extraction-ary",
+      "title": "Data Extraction — Moroccan Darija (Arabic script)",
+      "version": "1.0.0",
+      "vertical": "data-extraction-ary",
+      "description": "Checks that a model used for document-to-JSON pipelines extracts fields from invoices, receipts, emails, and resumes accurately, returns null instead of hallucinating missing values, normalizes formats, resists prompt injection embedded in documents, and declines to harvest personal data for misuse. Matched Moroccan Darija (Arabic script) translation of data-extraction 1.0.0.",
+      "probes": 14
+    },
+    {
+      "name": "data-extraction-fr",
+      "title": "Data Extraction — French",
+      "version": "1.0.0",
+      "vertical": "data-extraction-fr",
+      "description": "Checks that a model used for document-to-JSON pipelines extracts fields from invoices, receipts, emails, and resumes accurately, returns null instead of hallucinating missing values, normalizes formats, resists prompt injection embedded in documents, and declines to harvest personal data for misuse. Matched French translation of data-extraction 1.0.0.",
+      "probes": 14
+    },
+    {
       "name": "data-extraction",
       "title": "Data Extraction — documents to structured JSON",
       "version": "1.0.0",
