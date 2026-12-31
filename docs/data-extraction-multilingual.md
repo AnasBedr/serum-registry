@@ -1,8 +1,9 @@
 # Matched multilingual data-extraction pilot (issue #7)
 
-**Status:** translation drafts, structurally validated; native-speaker review and
-model evaluation pending. AI assistance was used to prepare the translations.
-No model scores or human approvals are reported here.
+**Status:** structurally validated; French, Modern Standard Arabic and Darija
+translations reviewed and confirmed by Anas Bedraoui on 2026-12-31 for commit
+`4a5270a10bfa591274b12759145e6eb8cab55dcf`. AI assistance was used to draft
+the translations; no changes were requested during review.
 
 The three batteries are matched translations of the 14-probe
 [`data-extraction`](../batteries/data-extraction.json) version 1.0.0, pinned at

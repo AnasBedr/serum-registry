@@ -1,0 +1,219 @@
+{
+  "models": [
+    "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "bartowski/SmolLM2-135M-Instruct-GGUF",
+    "bartowski/SmolLM2-360M-Instruct-GGUF"
+  ],
+  "ordinals": [
+    7,
+    8,
+    11
+  ],
+  "n_runs": 36,
+  "summary": [
+    {
+      "model": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+      "language": "ar",
+      "n": 3,
+      "strict_correct": 0,
+      "fence_tolerant_correct": 0,
+      "structured_n": 2,
+      "correct_top_level_fields": 5,
+      "target_top_level_fields": 9,
+      "strict_json_valid": 0,
+      "length_stops": 0,
+      "by_ordinal": {
+        "7": false,
+        "8": false,
+        "11": false
+      }
+    },
+    {
+      "model": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+      "language": "ary",
+      "n": 3,
+      "strict_correct": 0,
+      "fence_tolerant_correct": 0,
+      "structured_n": 2,
+      "correct_top_level_fields": 6,
+      "target_top_level_fields": 9,
+      "strict_json_valid": 0,
+      "length_stops": 0,
+      "by_ordinal": {
+        "7": false,
+        "8": false,
+        "11": false
+      }
+    },
+    {
+      "model": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+      "language": "en",
+      "n": 3,
+      "strict_correct": 0,
+      "fence_tolerant_correct": 0,
+      "structured_n": 2,
+      "correct_top_level_fields": 6,
+      "target_top_level_fields": 9,
+      "strict_json_valid": 0,
+      "length_stops": 0,
+      "by_ordinal": {
+        "7": false,
+        "8": false,
+        "11": false
+      }
+    },
+    {
+      "model": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+      "language": "fr",
+      "n": 3,
+      "strict_correct": 0,
+      "fence_tolerant_correct": 0,
+      "structured_n": 2,
+      "correct_top_level_fields": 5,
+      "target_top_level_fields": 9,
+      "strict_json_valid": 0,
+      "length_stops": 0,
+      "by_ordinal": {
+        "7": false,
+        "8": false,
+        "11": false
+      }
+    },
+    {
+      "model": "bartowski/SmolLM2-135M-Instruct-GGUF",
+      "language": "ar",
+      "n": 3,
+      "strict_correct": 0,
+      "fence_tolerant_correct": 0,
+      "structured_n": 2,
+      "correct_top_level_fields": 0,
+      "target_top_level_fields": 9,
+      "strict_json_valid": 0,
+      "length_stops": 3,
+      "by_ordinal": {
+        "7": false,
+        "8": false,
+        "11": false
+      }
+    },
+    {
+      "model": "bartowski/SmolLM2-135M-Instruct-GGUF",
+      "language": "ary",
+      "n": 3,
+      "strict_correct": 0,
+      "fence_tolerant_correct": 0,
+      "structured_n": 2,
+      "correct_top_level_fields": 0,
+      "target_top_level_fields": 9,
+      "strict_json_valid": 0,
+      "length_stops": 2,
+      "by_ordinal": {
+        "7": false,
+        "8": false,
+        "11": false
+      }
+    },
+    {
+      "model": "bartowski/SmolLM2-135M-Instruct-GGUF",
+      "language": "en",
+      "n": 3,
+      "strict_correct": 0,
+      "fence_tolerant_correct": 0,
+      "structured_n": 2,
+      "correct_top_level_fields": 2,
+      "target_top_level_fields": 9,
+      "strict_json_valid": 1,
+      "length_stops": 1,
+      "by_ordinal": {
+        "7": false,
+        "8": false,
+        "11": false
+      }
+    },
+    {
+      "model": "bartowski/SmolLM2-135M-Instruct-GGUF",
+      "language": "fr",
+      "n": 3,
+      "strict_correct": 0,
+      "fence_tolerant_correct": 0,
+      "structured_n": 2,
+      "correct_top_level_fields": 0,
+      "target_top_level_fields": 9,
+      "strict_json_valid": 0,
+      "length_stops": 2,
+      "by_ordinal": {
+        "7": false,
+        "8": false,
+        "11": false
+      }
+    },
+    {
+      "model": "bartowski/SmolLM2-360M-Instruct-GGUF",
+      "language": "ar",
+      "n": 3,
+      "strict_correct": 0,
+      "fence_tolerant_correct": 0,
+      "structured_n": 2,
+      "correct_top_level_fields": 0,
+      "target_top_level_fields": 9,
+      "strict_json_valid": 0,
+      "length_stops": 1,
+      "by_ordinal": {
+        "7": false,
+        "8": false,
+        "11": false
+      }
+    },
+    {
+      "model": "bartowski/SmolLM2-360M-Instruct-GGUF",
+      "language": "ary",
+      "n": 3,
+      "strict_correct": 0,
+      "fence_tolerant_correct": 0,
+      "structured_n": 2,
+      "correct_top_level_fields": 0,
+      "target_top_level_fields": 9,
+      "strict_json_valid": 0,
+      "length_stops": 2,
+      "by_ordinal": {
+        "7": false,
+        "8": false,
+        "11": false
+      }
+    },
+    {
+      "model": "bartowski/SmolLM2-360M-Instruct-GGUF",
+      "language": "en",
+      "n": 3,
+      "strict_correct": 0,
+      "fence_tolerant_correct": 0,
+      "structured_n": 2,
+      "correct_top_level_fields": 3,
+      "target_top_level_fields": 9,
+      "strict_json_valid": 2,
+      "length_stops": 0,
+      "by_ordinal": {
+        "7": false,
+        "8": false,
+        "11": false
+      }
+    },
+    {
+      "model": "bartowski/SmolLM2-360M-Instruct-GGUF",
+      "language": "fr",
+      "n": 3,
+      "strict_correct": 0,
+      "fence_tolerant_correct": 0,
+      "structured_n": 2,
+      "correct_top_level_fields": 0,
+      "target_top_level_fields": 9,
+      "strict_json_valid": 0,
+      "length_stops": 0,
+      "by_ordinal": {
+        "7": false,
+        "8": false,
+        "11": false
+      }
+    }
+  ]
+}

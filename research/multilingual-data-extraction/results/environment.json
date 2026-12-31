@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-31",
+  "candidate_prompt_source": "https://github.com/agentskillspro/serum/blob/eb7b2a1879d3a912b291c89d612da4f9dac0a93a/crates/serum-engine/src/lib.rs",
+  "battery_commit": "4a5270a10bfa591274b12759145e6eb8cab55dcf",
+  "llama_cpp_release": "b13849",
+  "llama_cpp_commit": "43f93ee8f1614e5d9b8af3ffa3be8af5c21d8100",
+  "binary_sha256": "6f2225d764e93ce6fd42712981c1391af36c6b87dc251b537e78aeb12aea7e21",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+  "threads": 2,
+  "parallel": 1,
+  "context": 2048,
+  "gpu_layers": 0,
+  "temperature": 0,
+  "seed": 42,
+  "max_tokens": 128,
+  "quantization": "Q4_K_M",
+  "template": "model GGUF default chat template",
+  "judge": "none (deterministic objective scoring)",
+  "notes": "Initial full-battery setup stopped after two English responses due to CPU throughput; the 36 matched single-slot trials are the completed pilot; further trials pending."
+}
